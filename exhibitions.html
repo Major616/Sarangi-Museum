@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarangi Gallery - Exhibitions</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header, nav, footer {
+
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.image-container {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+body {
+    background-image: url('https://img.freepik.com/premium-photo/old-brown-paper-grunge-abstract-frame-liquid-coffee-color-texture_51524-10155.jpg');
+    background-size: cover; /* Ensures the background image covers the entire element */
+    background-position: center; /* Centers the background image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-attachment: fixed; /* Fixes the background image to the viewport */
+    height: 100vh; /* Sets the height of the body to the full viewport height */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    margin: 0;
+    padding: 0;
+    font-family: Papyrus, fantasy;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo-container h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: auto;
+}
+.social-icons img {
+    transition: transform 0.3s ease; /* Smooth transition for the transform property */
+}
+
+.social-icons img:hover {
+    transform: scale(1.5); /* Slightly enlarge the icon on hover */
+}
+a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+    color: #C01527;
+    text-decoration:underline; 
+}
+
+.exhibition-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px;
+            padding: 20px;
+            width: 300px;
+        }
+        .exhibition-card img {
+            width: 200px;
+            height: 200px;
+        }
+        .exhibition-card h3 {
+            margin-top: 10px;
+        }
+        .exhibition-card p {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="https://png.pngtree.com/png-clipart/20231001/original/pngtree-minimalist-and-modern-museum-logos-for-companies-and-businesses-vector-png-image_12929012.png" alt="Museum Logo">
+                <h1>Sarangi Gallery</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="exhibitions.html">Exhibitions</a></li>
+                    
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/MuseumoftheGreatSouthern/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Facebook_Logo_2023.png" alt="Facebook"></a>
+                <a href="https://twitter.com/nmnewdelhi?lang=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/512px-Logo_of_Twitter.svg.png" alt="Twitter"></a>
+                <a href="https://www.instagram.com/vangoghmuseum/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram"></a>
+            </div>
+    </header>
+    <main>
+        <section id="exhibitions">
+            <div class="container">
+                <h1>     Current Exhibitions</h1>
+                <div class="gallery">
+                   <!-- Example Exhibition 1 -->
+<div class="exhibition-card">
+    <img src="https://i.pinimg.com/originals/38/72/90/387290800550b6e63228e6d7fd73f043.jpg" alt="Exhibition 1 Image">
+    <h3>Abstract Visions</h3>
+    <p>Explore the abstract forms and colors in this exhibition, showcasing the work of emerging artists.</p>
+</div>
+
+<!-- Example Exhibition 2 -->
+<div class="exhibition-card">
+    <img src="https://th.bing.com/th/id/R.75f8a12d9cfc2a592dcd83a3e0c3a0b1?rik=lLCzcbHmQj6q%2fw&riu=http%3a%2f%2fwww.createncraft.com%2fwp-content%2fuploads%2f2017%2f01%2fMcKinney-Natures-Palette-4.jpg&ehk=zut9GMOOeS34AsrvbOgZmwri0g2%2fX9KXix2kY12j%2f3U%3d&risl=&pid=ImgRaw&r=0" alt="Exhibition 2 Image">
+    <h3>Nature's Palette</h3>
+    <p>Discover the beauty of nature through the eyes of our featured artists, with a focus on landscapes and flora.</p>
+</div>
+
+<!-- Example Exhibition 3 -->
+<div class="exhibition-card">
+    <img src="https://th.bing.com/th/id/R.44d225830d4bc0250041d0b4179bdcf3?rik=TQ7v%2fyzIjpHKxQ&riu=http%3a%2f%2finside-carvoeiro.com%2fwp-content%2fuploads%2f2015%2f01%2fUrban-canvas-7.jpg&ehk=qZHTPQWduoEMZQ9aisPiJUSjXmDWXHOWMu7%2fx3hXymE%3d&risl=&pid=ImgRaw&r=0" alt="Exhibition 3 Image">
+    <h3>Urban Canvas</h3>
+    <p>Experience the vibrant and dynamic world of urban art, featuring pieces that reflect the city's energy and diversity.</p>
+</div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Sarangi Gallery. All rights reserved.</p>
+    </footer>
+</body>
+</html>

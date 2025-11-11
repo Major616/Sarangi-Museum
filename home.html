@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarangi Gallery</title>
+    <style>
+
+
+header, nav, footer {
+
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.image-container {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+body {
+    background-image: url('https://img.freepik.com/premium-photo/old-brown-paper-grunge-abstract-frame-liquid-coffee-color-texture_51524-10155.jpg');
+    background-size: cover; /* Ensures the background image covers the entire element */
+    background-position: center; /* Centers the background image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-attachment: fixed; /* Fixes the background image to the viewport */
+    height: 100vh; /* Sets the height of the body to the full viewport height */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    margin: 0;
+    padding: 0;
+    font-family: Papyrus, fantasy;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo-container h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: auto;
+}
+.social-icons img {
+    transition: transform 0.3s ease; /* Smooth transition for the transform property */
+}
+
+.social-icons img:hover {
+    transform: scale(1.5); /* Slightly enlarge the icon on hover */
+}
+a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+    color: #C01527;
+    text-decoration: underline;
+}
+
+
+
+.container {
+    display: flex;
+    flex-direction: column; /* Stacks items vertically */
+    align-items: center; /* Centers items horizontally */
+    gap: 20px; /* Creates space between items */
+    padding: 20px; /* Adds some padding around the container */
+}
+
+
+.card img {
+    width: 300px; /* Set the width of the image */
+    height: 300px; /* Set the height of the image */
+    object-fit: cover; /* Ensures the image covers the area without distorting its aspect ratio */
+}
+
+.event-details {
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .event-details img {
+            max-width: 100%;
+            height: auto;
+        }
+        .event-details h2 {
+            color: #333;
+        }
+        .event-details p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        .event-details .register-btn {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="https://png.pngtree.com/png-clipart/20231001/original/pngtree-minimalist-and-modern-museum-logos-for-companies-and-businesses-vector-png-image_12929012.png" alt="Museum Logo">
+                <h1>Sarangi Gallery</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="exhibitions.html">Exhibitions</a></li>
+                    
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/MuseumoftheGreatSouthern/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Facebook_Logo_2023.png" alt="Facebook"></a>
+                <a href="https://twitter.com/nmnewdelhi?lang=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/512px-Logo_of_Twitter.svg.png" alt="Twitter"></a>
+                <a href="https://www.instagram.com/vangoghmuseum/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram"></a>
+            </div>
+    </header>
+    <main>
+        <section id="home">
+            <div class="container">
+                <div>
+                    <h1>Welcome to Sarangi Museum</h1>
+                    <p>Discover the beauty of art and culture in our community.</p>
+                </div>
+                <div class="card">
+                    <img id="slideshow-image" src="https://boulmaneartgallery.dk/____impro/1/onewebmedia/20.jpeg?etag=%22104583-62eacb97%22&sourceContentType=image%2Fjpeg&quality=85" alt="Slideshow Image">
+                </div>
+            </div>
+
+            
+        </section>
+       
+
+        <section id="events">
+            <div class="event-details">
+                <h2>Upcoming Event: Jazz Night</h2>
+                <img style="height: 350px; width: 350px;" src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/jazz-night-banner-design-template-391f0de46316e664befcd0bec96a7bc4_screen.jpg?ts=1640883865" alt="Jazz Night Banner">
+                <p>Join us for an unforgettable night of jazz music at the iconic Blue Note Jazz Club. Experience live performances by renowned artists and enjoy a night of great food and drinks.</p>
+                <p>Date: April 30, 2024</p>
+                <p>Location: Blue Note Jazz Club, 123 Jazz Street, New York, NY</p>
+                <p>Time: 7:00 PM - 11:00 PM</p>
+                <p>Tickets: $50 per person</p>
+                <a href="https://jazznightschool.org/collections/pre-registration?page=2" class="register-btn">Register Now</a>
+            </div>
+        </section>
+       
+        <script>
+            // Array of image URLs
+            const images = [
+                "https://boulmaneartgallery.dk/____impro/1/onewebmedia/20.jpeg?etag=%22104583-62eacb97%22&sourceContentType=image%2Fjpeg&quality=85",
+                "https://www.booksmithstudio.com/wp-content/uploads/2012/05/MyGuitarCanSING_NikkiSmith_web.jpg",
+                "https://i.pinimg.com/564x/c4/73/4e/c4734e55a3d4585763758c0a3571a3b8.jpg",
+                "https://ctl.s6img.com/society6/img/OLTwIvSL-yzZpBjQUZelMiCk4j8/w_700/prints/~artwork/s6-0026/a/12112292_14111701/~~/music-is-my-heart-prints.jpg"
+            ];
+        
+            // Index to keep track of the current image
+            let currentImageIndex = 0;
+        
+            // Function to change the image
+            function changeImage() {
+                const imageElement = document.getElementById('slideshow-image');
+                imageElement.src = images[currentImageIndex];
+                currentImageIndex = (currentImageIndex + 1) % images.length; // Loop back to the start if we've reached the end
+            }
+        
+            // Change the image every 3 seconds
+            setInterval(changeImage, 900);
+        </script>
+        
+            
+    </main>
+    <footer>
+        <p>&copy; 2024 Sarangi Gallery. All rights reserved.</p>
+    </footer>
+</body>
+</html>

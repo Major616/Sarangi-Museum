@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+               body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header, nav, footer {
+
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.image-container {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+body {
+    background-image: url('https://img.freepik.com/premium-photo/old-brown-paper-grunge-abstract-frame-liquid-coffee-color-texture_51524-10155.jpg');
+    background-size: cover; /* Ensures the background image covers the entire element */
+    background-position: center; /* Centers the background image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-attachment: fixed; /* Fixes the background image to the viewport */
+    height: 100vh; /* Sets the height of the body to the full viewport height */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    margin: 0;
+    padding: 0;
+    font-family: Papyrus, fantasy;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo-container h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: auto;
+}
+.social-icons img {
+    transition: transform 0.3s ease; /* Smooth transition for the transform property */
+}
+
+.social-icons img:hover {
+    transform: scale(1.5); /* Slightly enlarge the icon on hover */
+}
+a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+    color: #C01527;
+    text-decoration:underline; 
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="https://png.pngtree.com/png-clipart/20231001/original/pngtree-minimalist-and-modern-museum-logos-for-companies-and-businesses-vector-png-image_12929012.png" alt="Museum Logo">
+                <h1>Sarangi Gallery</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="exhibitions.html">Exhibitions</a></li>
+                    
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/MuseumoftheGreatSouthern/"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Facebook_Logo_2023.png" alt="Facebook"></a>
+                <a href="https://twitter.com/nmnewdelhi?lang=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/512px-Logo_of_Twitter.svg.png" alt="Twitter"></a>
+                <a href="https://www.instagram.com/vangoghmuseum/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png" alt="Instagram"></a>
+            </div>
+    
+</header>
+<main>
+    <section id="contact-us">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We're here to help! If you have any questions, feedback, or need assistance, please don't hesitate to reach out. We're looking forward to hearing from you.</p>
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <input type="submit" value="Submit">
+            </form>
+            <div id="messageSubmitted" style="display: none;">
+                <p>Message submitted!</p>
+            </div>
+            <div class="contact-info">
+                <h2>Our Contact Information</h2>
+                <p>Address: 123 Art Street, Art City, AR 12345</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Email: info@artgallery.com</p>
+            </div>
+            
+        </div>
+    </section>
+</main>
+    <footer>
+        <p>&copy; 2024 Sarangi Gallery. All rights reserved.</p>
+    </footer>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent the form from submitting normally
+            document.getElementById('messageSubmitted').style.display = 'block'; // Show the message
+        });
+    </script>
+</body>
+</html>
